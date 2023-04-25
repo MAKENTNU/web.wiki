@@ -45,5 +45,6 @@ which might have been updated since the time of writing (Fomantic-UI 2.9.2 was t
    1. Within `dist/themes/default/assets/fonts`, delete the files whose names begin with `Lato` (these are not needed, as we use our own font)
    1. Within `src/web/static/lib/fomantic-ui/themes/default`, delete the old `assets` folder
    1. Move the new `assets` folder (`dist/themes/default/assets`) to `src/web/static/lib/fomantic-ui/themes/default`
-1. Delete the whole `semantic` folder (`node/semantic`) and **use Git to reset deleting any existing committed files within that folder**.
-   If on Windows, also reset any `/` characters being changed to `\\` in `node/semantic.json`.
+1. Delete the whole `semantic` folder (`node/semantic`) and **use Git to reset any existing committed files within that folder that have been deleted**.
+   If on Windows, also reset any `/` characters that have been changed to `\\` in `node/semantic.json`.
+1. Commit the changes.
