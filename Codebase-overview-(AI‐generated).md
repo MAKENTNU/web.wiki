@@ -35,7 +35,6 @@ Welcome to **MAKENTNU** - a comprehensive student makerspace management platform
 
 The project uses **django-hosts** to support multiple subdomains under a single Django instance:
 - **main**: www.makentnu.no (primary website)
-- **docs**: docs.makentnu.no (internal documentation)
 - **internal**: internal.makentnu.no (member-only tools)
 
 See [web/hosts.py](web/src/web/hosts.py) for the subdomain configuration.
@@ -58,14 +57,13 @@ The project is organized into **15 Django applications**, each responsible for a
 
 ### Core Business Logic
 
-#### [**make_queue**](web/src/make_queue/) - Machine Reservations & Training
-**The most complex application - the heart of the makerspace operations**
+#### [**make_queue**](web/src/make_queue/) - Machine Reservations
 
 **Responsibilities**:
 - Manage physical machines (3D printers, CNC, laser cutters, etc.)
 - Track machine availability with time-based reservation rules
 - Manage user bookings and quotas
-- Track training courses and prerequisites
+- Track prerequisites for training course completion
 - Control machine access based on course completion
 
 **Key Concepts**:
